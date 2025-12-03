@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smothy Energy&Focus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="container header-inner">
+      <div class="logo" id="brand">
+        <i class="bolt">⚡</i>
+        <span id="brandName">Smothy</span>
+      </div>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="product.html" data-i18n="nav.product">Product</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="cart.html" class="cart-link" id="cartLink">Cart (<span id="cartCount">0</span>)</a>
+      </nav>
+
+      <div class="actions">
+        <select id="langSelect" aria-label="Choose language">
+          <option value="auto">Auto</option>
+          <option value="ar">العربية</option>
+          <option value="fr">Français</option>
+          <option value="en">English</option>
+        </select>
+        <a href="product.html" class="btn primary" id="buyNowBtn" data-i18n="cta.buy">Buy Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 data-i18n="hero.title">Smothy Energy & Focus</h1>
+          <p class="lead" data-i18n="hero.subtitle">Natural capsules for steady energy and focus.</p>
+          <p data-i18n="hero.desc">100% natural capsules — no added sugar, no artificial stuff. Feel alert and focused all day.</p>
+          <div class="hero-cta">
+            <a href="product.html" class="btn primary" data-i18n="hero.cta">Order Now</a>
+            <a href="#features" class="btn ghost" data-i18n="hero.learn">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="pill-card">
+            <div class="pill-visual">💊</div>
+            <div class="pill-info">
+              <h3 data-i18n="hero.card_title">30 capsules</h3>
+              <p data-i18n="hero.card_sub">One month supply</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2 data-i18n="features.title">Why choose Smothy?</h2>
+        <div class="grid features-grid">
+          <div class="card">
+            <div class="icon">⚡</div>
+            <h4 data-i18n="features.energy">Sustained Energy</h4>
+            <p data-i18n="features.energy_desc">Natural boost without crashes.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🎯</div>
+            <h4 data-i18n="features.focus">Improved Focus</h4>
+            <p data-i18n="features.focus_desc">Better concentration during study/work.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🌿</div>
+            <h4 data-i18n="features.natural">100% Natural</h4>
+            <p data-i18n="features.natural_desc">No artificial ingredients.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-teaser">
+      <div class="container">
+        <h2 data-i18n="products.title">Our Offers</h2>
+        <div class="products-row">
+          <div class="product-card">
+            <h3 data-i18n="products.starter.title">Starter</h3>
+            <p data-i18n="products.starter.desc">30 capsules</p>
+            <div class="price">
+              <span class="current">149 MAD</span>
+              <a href="product.html" class="btn small" data-i18n="products.buy">Buy</a>
+            </div>
+          </div>
+          <div class="product-card featured">
+            <h3 data-i18n="products.medium.title">Medium</h3>
+            <p data-i18n="products.medium.desc">90 capsules</p>
+            <div class="price">
+              <span class="current">379 MAD</span>
+              <a href="product.html" class="btn small" data-i18n="products.buy">Buy</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <h3 data-i18n="products.family.title">Family</h3>
+            <p data-i18n="products.family.desc">180 capsules</p>
+            <div class="price">
+              <span class="current">699 MAD</span>
+              <a href="product.html" class="btn small" data-i18n="products.buy">Buy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <!-- Branding & Description -->
+    <div class="footer-col">
+      <div class="logo">
+        <i class="bolt">⚡</i>
+        <span>Smothy</span>
+      </div>
+      <p>100% natural capsules for daily energy.</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/othmanekistas" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/othmanekistas" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/212769377364" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h4>روابط سريعة</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h4>اتصل بنا</h4>
+      <p>Othmane Kistas</p>
+      <p>Tel: <a href="tel:+212769377364">+212 769 377 364</a></p>
+      <p>Email: <a href="mailto:info@smothy.example">Saadkis885@gamail.com</a></p>
+      <p>Localisation: Casablanca, Rabat, El Jadida, Marrakech</p>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="container footer-bottom">
+    <small>© <span id="year">2025</span> Smothy Energy&Focus | Designed by Khadija Kistas. All rights reserved.</small>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

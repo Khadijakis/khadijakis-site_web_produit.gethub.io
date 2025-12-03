@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Cart — Smothy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- header (same) -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <div class="logo" id="brand"><i class="bolt">⚡</i><span id="brandName">Smothy</span></div>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="product.html" data-i18n="nav.product">Product</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="cart.html" class="cart-link" id="cartLink">Cart (<span id="cartCount">0</span>)</a>
+      </nav>
+      <div class="actions">
+        <select id="langSelect" aria-label="Choose language">
+          <option value="auto">Auto</option>
+          <option value="ar">العربية</option>
+          <option value="fr">Français</option>
+          <option value="en">English</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 data-i18n="cart.title">Your Cart</h1>
+        <div id="cartContainer" class="cart-container">
+          <!-- JS fills cart rows -->
+        </div>
+        <div class="cart-summary">
+          <div><strong data-i18n="cart.subtotal">Subtotal</strong>: <span id="subtotal">0 MAD</span></div>
+          <a href="checkout.html" class="btn primary" id="checkoutBtn" data-i18n="cart.checkout">Proceed to Checkout</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <!-- Branding & Description -->
+    <div class="footer-col">
+      <div class="logo">
+        <i class="bolt">⚡</i>
+        <span>Smothy</span>
+      </div>
+      <p>100% natural capsules for daily energy.</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/othmanekistas" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/othmanekistas" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/212769377364" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h4>روابط سريعة</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h4>اتصل بنا</h4>
+      <p>Othmane Kistas</p>
+      <p>Tel: <a href="tel:+212769377364">+212 769 377 364</a></p>
+      <p>Email: <a href="mailto:info@smothy.example">Saadkis885@gamail.com</a></p>
+      <p>Localisation: Casablanca, Rabat, El Jadida, Marrakech</p>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="container footer-bottom">
+    <small>© <span id="year">2025</span> Smothy Energy&Focus | Designed by Khadija Kistas. All rights reserved.</small>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
